@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808"><title>Virginia y yo | Cinco meses</title>
+<style>
+:root{--red:#e50914;--bg:#080808}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}button{font:inherit;cursor:pointer}
+header{height:68px;position:absolute;z-index:4;inset:0 0 auto;display:flex;align-items:center;gap:28px;padding:0 5%;background:linear-gradient(#000c,transparent)}.logo{font-size:30px;font-weight:900;letter-spacing:-3px;color:var(--red)}nav{font-size:13px;color:#eee}nav span{margin-right:20px}
+.hero{min-height:710px;height:94vh;max-height:920px;position:relative;display:flex;align-items:flex-end;padding:130px 6% 76px;overflow:hidden}.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;opacity:.69;animation:slowzoom 18s ease-in-out infinite alternate}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080808 0%,#080808d9 27%,#08080848 78%),linear-gradient(0deg,#080808 0%,transparent 62%)}
+.copy{position:relative;z-index:2;max-width:660px;animation:rise 1.2s ease both}.kicker{font-size:12px;letter-spacing:4px;font-weight:bold;margin-bottom:14px}.kicker b{color:var(--red);font-size:19px;margin-right:8px}h1{font-size:clamp(43px,7vw,84px);line-height:.92;letter-spacing:-3px;text-transform:uppercase;margin:0 0 20px;text-shadow:0 3px 25px #000}.meta{color:#b5e7bd;font-size:14px;font-weight:bold;margin-bottom:14px}.desc{font-size:17px;line-height:1.65;max-width:590px;color:#eee;margin:0 0 24px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:4px;padding:13px 23px;font-weight:bold;display:flex;gap:9px;align-items:center;transition:transform .2s}.btn:hover{transform:translateY(-2px)}.play{background:white;color:#111}.info{background:#ffffff35;color:white;backdrop-filter:blur(5px)}
+main{margin-top:-10px;position:relative;z-index:2;padding:0 5% 55px}.section-title{font-size:21px;margin:0 0 15px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{border:0;padding:0;position:relative;height:clamp(155px,24vw,260px);overflow:hidden;border-radius:4px;background:#222;text-align:left;color:white}.card img{width:100%;height:100%;object-fit:cover;transition:transform .35s,filter .35s}.card:hover img{transform:scale(1.06);filter:brightness(.7)}.card span{position:absolute;left:14px;bottom:14px;font-weight:bold;text-shadow:0 2px 8px #000;font-size:16px}footer{padding:22px 5% 40px;color:#777;font-size:12px}
+.overlay{display:none;position:fixed;inset:0;background:#000e;z-index:10;overflow:auto;padding:22px}.overlay.open{display:grid;place-items:center}.modal{width:min(820px,100%);background:#181818;border-radius:7px;overflow:hidden;box-shadow:0 20px 90px #000}.modal-img{height:min(35vh,280px);width:100%;object-fit:cover;display:block;filter:brightness(.68)}.modal-body{padding:24px clamp(18px,5vw,42px) 34px}.close{float:right;border:0;background:#333;color:#fff;border-radius:50%;width:36px;height:36px;font-size:23px}.green{color:#46d369;font-weight:bold;font-size:13px;margin:5px 0 12px}h2{font-size:clamp(23px,4vw,31px);margin:0 0 17px}.letter{font:16px/1.85 Georgia,serif;color:#eee}.letter p{margin:0 0 15px}.letter .lead{font-size:19px;color:#ffd6dc;font-weight:bold}.sign{text-align:right;color:#ffb6c0;font-style:italic;font-weight:bold;margin-top:20px}.progress{height:3px;background:#555;margin-top:22px}.progress i{display:block;height:100%;width:100%;background:var(--red);transform-origin:left;animation:load 2s}
+@keyframes load{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}@keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+@media(max-width:650px){nav{display:none}.hero{min-height:720px;height:94vh;padding:110px 22px 55px}.hero-photo{object-position:56% center}.cards{grid-template-columns:1fr}.card{height:190px}main{padding-left:18px;padding-right:18px}.desc{font-size:15px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="logo">N</div><nav><span>Inicio</span><span>Nuestra historia</span><span>Mi lista</span></nav></header>
+<section class="hero"><img class="hero-photo" src="assets/portada.jpg" alt="Virginia y su pareja juntos"><div class="copy">
+<div class="kicker"><b>N</b> UNA HISTORIA ORIGINAL · EDICIÓN ESPECIAL</div><h1>Virginia<br>y yo</h1><div class="meta">5 MESES JUNTOS &nbsp; • &nbsp; ROMANCE &nbsp; • &nbsp; NUESTRA HISTORIA</div>
+<p class="desc">Hay historias que no necesitan un guion perfecto: solo dos personas que se encuentran, se acompañan y deciden seguir escribiendo nuevos capítulos. Esta historia tiene una protagonista que hace mis días más especiales: tú. ❤️</p>
+<div class="actions"><button class="btn play" id="play">▶ Ver nuestra dedicatoria</button><button class="btn info" id="info">ⓘ Más información</button></div></div></section>
+<main><h2 class="section-title">Algunos capítulos de nuestra historia</h2><div class="cards">
+<button class="card" data-photo="assets/portada.jpg" data-title="El comienzo"><img src="assets/portada.jpg" alt="Selfie juntos"><span>01 · El comienzo</span></button>
+<button class="card" data-photo="assets/paseo.jpg" data-title="Un día contigo"><img src="assets/paseo.jpg" alt="Paseo juntos"><span>02 · Un día contigo</span></button>
+<button class="card" data-photo="assets/navidad.jpg" data-title="Recuerdos que brillan"><img src="assets/navidad.jpg" alt="Juntos junto al árbol de Navidad"><span>03 · Recuerdos que brillan</span></button></div></main>
+<footer>Una producción hecha con cariño, solo para Virginia. ❤️</footer>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Dedicatoria de cinco meses"><div class="modal">
+<img class="modal-img" id="modalImg" src="assets/portada.jpg" alt="Virginia y su pareja"><div class="modal-body"><button class="close" id="close" aria-label="Cerrar">×</button>
+<div class="green">▶ EPISODIO ESPECIAL · 5 MESES</div><h2 id="modalTitle">Felices 5 meses, mi amor. ❤️</h2><div class="letter">
+<p class="lead">Mi Virginia, mi amor: ❤️</p>
+<p>Hoy celebramos cinco meses de nuestra historia, y quiero que sepas lo feliz que me hace tenerte a mi lado. Puede que cinco meses parezcan poco frente a todo lo que todavía nos queda por vivir, pero para mí están llenos de momentos que guardo con muchísimo cariño.</p>
+<p>Quiero agradecerte por todo lo que hemos compartido durante este tiempo, por cada sonrisa, cada abrazo y cada momento juntos.</p>
+<p>Sobre todo, gracias por estar presente incluso en mis momentos bajos, por preocuparte por mí y acompañarme cuando no estoy en mi mejor ánimo. Quizás no siempre encuentre las palabras para expresarlo, pero valoro muchísimo que estés a mi lado.</p>
+<p>Me hace feliz tenerte en mi vida y seguir construyendo algo bonito contigo. No espero que todo sea perfecto, solo quiero que sigamos eligiéndonos, apoyándonos y creando recuerdos juntos.</p>
+<p><strong>Gracias por estos cinco meses. Te quiero muchísimo. ❤️</strong></p>
+<div class="sign">Con todo mi cariño, hoy y en los capítulos que vienen. ❤️</div></div><div class="progress"><i></i></div></div></div></div>
+<script>
+const overlay=document.getElementById('overlay'),img=document.getElementById('modalImg'),title=document.getElementById('modalTitle');
+function open(photo='assets/portada.jpg',name='Felices 5 meses, mi amor. ❤️'){img.src=photo;title.textContent=name;overlay.classList.add('open');document.body.style.overflow='hidden'}
+function close(){overlay.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('play').onclick=()=>open();document.getElementById('info').onclick=()=>open();
+document.querySelectorAll('.card').forEach(c=>c.onclick=()=>open(c.dataset.photo,c.dataset.title));
+document.getElementById('close').onclick=close;overlay.onclick=e=>{if(e.target===overlay)close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+</script></body></html>
